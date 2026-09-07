@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Responsive Layout</title>
+
+    <style>
+        body {
+            margin: 0;
+            display: grid;
+            grid-template-rows: auto 1fr auto;
+            min-height: 100vh;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            padding: 20px;
+            background: lightgray;
+        }
+
+        nav {
+            display: flex;
+            gap: 20px;
+        }
+
+        main {
+            display: grid;
+            grid-template-columns: 3fr 1fr;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        article {
+            display: flex;
+            gap: 20px;
+        }
+
+        .box {
+            padding: 40px;
+            background: lightblue;
+        }
+
+        h1 {
+            animation: fade 2s;
+        }
+
+        @keyframes fade {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: lightgray;
+        }
+
+        @media (max-width: 600px) {
+            main {
+                grid-template-columns: 1fr;
+            }
+
+            article {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <b>My Logo</b>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+    </nav>
+</header>
+
+<main>
+    <article>
+        <div class="box">Box 1</div>
+        <div class="box">Box 2</div>
+        <div class="box">Box 3</div>
+    </article>
+
+    <aside>
+        <h2>Sidebar</h2>
+        <p>Sidebar content</p>
+    </aside>
+</main>
+
+<footer>
+    © 2026 My Website
+</footer>
+
+</body>
+</html>

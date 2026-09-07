@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+
+    <style>
+        body {
+            margin: 0;
+            display: grid;
+            grid-template-columns: 1fr 3fr;
+            grid-template-rows: auto 1fr;
+            gap: 10px;
+        }
+
+        header {
+            grid-column: span 2;
+            padding: 20px;
+            background: lightgray;
+            text-align: center;
+        }
+
+        aside {
+            padding: 20px;
+        }
+
+        aside a {
+            display: block;
+            margin: 15px;
+        }
+
+        main {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .box {
+            padding: 40px;
+            background: lightblue;
+            text-align: center;
+            transition: 0.3s;
+        }
+
+        .box:nth-child(3) {
+            grid-column: span 2;
+        }
+
+        .box:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 10px gray;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>Dashboard</header>
+
+<aside>
+    <a href="#">Home</a>
+    <a href="#">Profile</a>
+    <a href="#">Settings</a>
+</aside>
+
+<main>
+    <div class="box">Box 1</div>
+    <div class="box">Box 2</div>
+    <div class="box">Box 3</div>
+    <div class="box">Box 4</div>
+</main>
+
+</body>
+</html>

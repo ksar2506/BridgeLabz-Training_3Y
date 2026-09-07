@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Blog</title>
+
+    <style>
+        body {
+            margin: 0;
+            display: grid;
+            grid-template-areas:
+                "header header"
+                "sidebar main"
+                "footer footer";
+            grid-template-columns: 1fr 3fr;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        header {
+            grid-area: header;
+            padding: 20px;
+        }
+
+        aside {
+            grid-area: sidebar;
+        }
+
+        main {
+            grid-area: main;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        article {
+            padding: 20px;
+            border: 1px solid gray;
+        }
+
+        footer {
+            grid-area: footer;
+            padding: 20px;
+        }
+
+        @media (max-width: 800px) {
+            body {
+                grid-template-areas:
+                    "header"
+                    "main"
+                    "sidebar"
+                    "footer";
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>My Blog</h1>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+    </nav>
+</header>
+
+<aside>
+    <h3>Categories</h3>
+    <p>Technology</p>
+    <p>Travel</p>
+    <p>Education</p>
+</aside>
+
+<main>
+    <article>
+        <h2>Blog Post 1</h2>
+        <p>This is my first blog post.</p>
+    </article>
+
+    <article>
+        <h2>Blog Post 2</h2>
+        <p>This is my second blog post.</p>
+    </article>
+</main>
+
+<footer>
+    Contact: example@email.com
+</footer>
+
+</body>
+</html>
