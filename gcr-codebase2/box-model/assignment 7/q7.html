@@ -1,0 +1,189 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Typography and Text Styling</title>
+
+    <style>
+        /* Basic page styling */
+        body {
+            margin: 0;
+            background-color: #f4f6f8;
+            color: #333;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Header styling */
+        header {
+            background-color: #243447;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        header h1 {
+            font-family: Georgia, serif;
+            font-size: 36px;
+            letter-spacing: 2px;
+        }
+
+        /* Main article container */
+        main {
+            max-width: 850px;
+            margin: 30px auto;
+            padding: 30px;
+            background-color: white;
+            border-radius: 10px;
+        }
+
+        /* Article heading */
+        h2 {
+            font-family: Georgia, serif;
+            font-size: 28px;
+            font-weight: 700;
+            color: #243447;
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        /* Paragraph styling */
+        article p {
+            font-family: Arial, sans-serif;
+            font-size: 18px;
+            font-weight: 400;
+            line-height: 1.8;
+            letter-spacing: 0.5px;
+            text-align: justify;
+            margin-bottom: 25px;
+        }
+
+        /* First letter pseudo-element */
+        article p::first-letter {
+            font-size: 42px;
+            font-weight: bold;
+            color: #e67e22;
+        }
+
+        /* First line pseudo-element */
+        article p::first-line {
+            font-weight: bold;
+        }
+
+        /* Highlighted text */
+        mark {
+            background-color: #ffe082;
+            color: #7a4b00;
+            padding: 2px 5px;
+        }
+
+        /* Strong text styling */
+        strong {
+            color: #c0392b;
+            font-weight: 700;
+        }
+
+        /* Emphasized text styling */
+        em {
+            color: #2980b9;
+            font-style: italic;
+        }
+
+        /* Blockquote styling */
+        blockquote {
+            margin: 25px 0;
+            padding: 20px;
+            border-left: 6px solid #3498db;
+            background-color: #eaf4fb;
+            font-family: Georgia, serif;
+            font-size: 19px;
+            font-style: italic;
+            line-height: 1.7;
+        }
+
+        /* Footer styling */
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #243447;
+            color: white;
+        }
+
+        /* Responsive design */
+        @media (max-width: 600px) {
+            main {
+                margin: 15px;
+                padding: 20px;
+            }
+
+            header h1 {
+                font-size: 28px;
+            }
+
+            article p {
+                font-size: 16px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Typography and Text Styling</h1>
+    </header>
+
+    <main>
+        <article>
+            <h2>The Importance of Good Typography</h2>
+
+            <p>
+                Typography plays an important role in web design.
+                It improves readability and helps users understand
+                information clearly. A good combination of font
+                families, sizes, and spacing creates a pleasant
+                reading experience.
+            </p>
+
+            <p>
+                Using <mark>different font styles</mark> can make
+                important information stand out. <strong>Bold text</strong>
+                highlights key points, while <em>italic text</em>
+                adds emphasis to specific words or phrases.
+            </p>
+
+            <blockquote>
+                "Good typography is not just about beautiful letters;
+                it is about making information easy to understand."
+            </blockquote>
+
+            <p>
+                Proper line-height, letter-spacing, and text alignment
+                make paragraphs more comfortable to read. Consistent
+                spacing and clear typography help create a balanced
+                and professional webpage.
+            </p>
+
+            <p>
+                A well-designed article combines readable fonts with
+                appropriate font weights and sizes. These simple CSS
+                properties can significantly improve the overall
+                appearance and usability of a website.
+            </p>
+
+            <p>
+                The use of pseudo-elements such as
+                <strong>::first-letter</strong> and
+                <strong>::first-line</strong> adds visual emphasis
+                without changing the actual text content.
+            </p>
+        </article>
+    </main>
+
+    <footer>
+        <p>© 2026 Typography Practice</p>
+    </footer>
+
+</body>
+</html>

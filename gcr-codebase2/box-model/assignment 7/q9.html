@@ -1,0 +1,164 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Outline and Focus Styling</title>
+
+    <style>
+        /* Basic page styling */
+        body {
+            margin: 0;
+            min-height: 100vh;
+            font-family: Arial, sans-serif;
+            background-color: #eef2f7;
+
+            /* Center the form using Flexbox */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* Form container */
+        .form-container {
+            width: 350px;
+            padding: 30px;
+            background-color: white;
+            border-radius: 12px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.12);
+        }
+
+        h1 {
+            text-align: center;
+            color: #243447;
+            margin-bottom: 25px;
+        }
+
+        /* Uniform spacing between form elements */
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: bold;
+            color: #333;
+        }
+
+        /* Common input and textarea styling */
+        input,
+        textarea {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid #cbd5e1;
+            border-radius: 8px;
+            box-sizing: border-box;
+            font-size: 16px;
+            background-color: #f8fafc;
+
+            /* Smooth outline transition */
+            transition: outline 0.3s ease,
+                        outline-offset 0.3s ease,
+                        border-color 0.3s ease,
+                        box-shadow 0.3s ease;
+        }
+
+        textarea {
+            height: 100px;
+            resize: vertical;
+        }
+
+        /* Different outline styles */
+        .solid-outline {
+            outline: 2px solid #64748b;
+            outline-offset: 3px;
+        }
+
+        .dashed-outline {
+            outline: 2px dashed #f59e0b;
+            outline-offset: 4px;
+        }
+
+        .dotted-outline {
+            outline: 2px dotted #8b5cf6;
+            outline-offset: 5px;
+        }
+
+        /* Focus selector: changes outline color on focus */
+        input:focus,
+        textarea:focus {
+            outline: 3px solid #2563eb;
+            outline-offset: 4px;
+            border-color: #2563eb;
+            box-shadow: 0 0 8px rgba(37, 99, 235, 0.2);
+        }
+
+        /* Submit button */
+        button {
+            width: 100%;
+            padding: 12px;
+            border: none;
+            border-radius: 8px;
+            background-color: #2563eb;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        button:hover {
+            background-color: #1d4ed8;
+        }
+    </style>
+</head>
+
+<body>
+
+    <main class="form-container">
+
+        <h1>Contact Form</h1>
+
+        <form>
+
+            <div class="form-group">
+                <label for="name">Name</label>
+                <input
+                    type="text"
+                    id="name"
+                    placeholder="Enter your name"
+                    class="solid-outline"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Enter your email"
+                    class="dashed-outline"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="message">Message</label>
+                <textarea
+                    id="message"
+                    placeholder="Write your message"
+                    class="dotted-outline"
+                    required
+                ></textarea>
+            </div>
+
+            <button type="submit">Submit</button>
+
+        </form>
+
+    </main>
+
+</body>
+</html>

@@ -1,0 +1,185 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Box Model Exploration</title>
+
+    <style>
+        /* Basic page styling */
+        body {
+            margin: 0;
+            min-height: 100vh;
+            font-family: Arial, sans-serif;
+            background-color: #f3f4f6;
+            color: #222;
+
+            /* Center the demonstration using Flexbox */
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 30px;
+            box-sizing: border-box;
+        }
+
+        h1 {
+            margin-bottom: 10px;
+        }
+
+        .intro {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        /* Container for the box model demonstration */
+        .box-model {
+            background-color: #f9c74f; /* Margin layer */
+            outline: 3px dashed #d62828;
+            outline-offset: 5px;
+            padding: 25px; /* Padding layer */
+            border: 12px solid #277da1; /* Border layer */
+            margin: 25px; /* Margin layer */
+            width: 300px;
+            box-sizing: border-box;
+        }
+
+        /* Content layer */
+        .content {
+            background-color: #90be6d;
+            padding: 20px;
+            text-align: center;
+            font-weight: bold;
+        }
+
+        /* Descriptive labels */
+        .description {
+            max-width: 700px;
+            margin: 25px auto;
+            line-height: 1.6;
+        }
+
+        .description p {
+            margin: 12px 0;
+        }
+
+        .margin-text {
+            color: #b91c1c;
+        }
+
+        .border-text {
+            color: #277da1;
+        }
+
+        .padding-text {
+            color: #a16207;
+        }
+
+        .content-text {
+            color: #166534;
+        }
+
+        /* Box sizing comparison */
+        .comparison {
+            display: flex;
+            gap: 30px;
+            justify-content: center;
+            align-items: stretch;
+            flex-wrap: wrap;
+            margin-top: 25px;
+        }
+
+        .comparison-box {
+            width: 250px;
+            height: 150px;
+            padding: 20px;
+            border: 10px solid #555;
+            background-color: #dbeafe;
+            text-align: center;
+        }
+
+        /* Default content-box: width excludes padding and border */
+        .content-box {
+            box-sizing: content-box;
+        }
+
+        /* Border-box: width includes padding and border */
+        .border-box {
+            box-sizing: border-box;
+        }
+
+        .comparison h3 {
+            margin-top: 0;
+        }
+
+        footer {
+            margin-top: 35px;
+            text-align: center;
+            color: #555;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>CSS Box Model Exploration</h1>
+
+    <p class="intro">
+        Every HTML element is made up of content, padding, border, and margin.
+    </p>
+
+    <!-- Main box model demonstration -->
+    <section class="box-model">
+
+        <!-- Content layer -->
+        <div class="content">
+            Content
+            <p>Actual text and information inside the element.</p>
+        </div>
+
+    </section>
+
+    <!-- Descriptions of each box model layer -->
+    <section class="description">
+
+        <p class="content-text">
+            <strong>Content:</strong> The innermost area containing text or other elements.
+        </p>
+
+        <p class="padding-text">
+            <strong>Padding:</strong> The space between the content and the border.
+        </p>
+
+        <p class="border-text">
+            <strong>Border:</strong> The visible line surrounding the padding and content.
+        </p>
+
+        <p class="margin-text">
+            <strong>Margin:</strong> The outer space separating the element from other elements.
+        </p>
+
+    </section>
+
+    <!-- Demonstration of box-sizing -->
+    <h2>Box-Sizing Comparison</h2>
+
+    <section class="comparison">
+
+        <div class="comparison-box content-box">
+            <h3>content-box</h3>
+            <p>Width excludes padding and border.</p>
+        </div>
+
+        <div class="comparison-box border-box">
+            <h3>border-box</h3>
+            <p>Width includes padding and border.</p>
+        </div>
+
+    </section>
+
+    <footer>
+        <p>CSS Box Model Practice</p>
+    </footer>
+
+</body>
+</html>

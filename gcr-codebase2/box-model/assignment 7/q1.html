@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Borders and Padding</title>
+
+    <style>
+        /* Flexbox aligns boxes horizontally */
+        .container {
+            display: flex;
+            gap: 20px;
+        }
+
+        .box {
+            border-radius: 15px;
+            transition: border-color 0.3s;
+        }
+
+        .box:hover {
+            border-color: red;
+        }
+
+        .solid {
+            border: 3px solid black;
+            padding: 10px;
+        }
+
+        .dashed {
+            border: 3px dashed blue;
+            padding: 20px;
+        }
+
+        .double {
+            border: 5px double green;
+            padding: 30px;
+        }
+
+        .groove {
+            border: 5px groove purple;
+            padding: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Borders and Padding</h1>
+</header>
+
+<main>
+    <section class="container">
+        <div class="box solid">Solid Border</div>
+        <div class="box dashed">Dashed Border</div>
+        <div class="box double">Double Border</div>
+        <div class="box groove">Groove Border</div>
+    </section>
+</main>
+
+<footer>
+    <p>Border demonstration</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,165 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced CSS Selectors</title>
+
+    <style>
+        /* Basic page styling */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            padding: 30px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #333;
+        }
+
+        .container {
+            max-width: 700px;
+            margin: auto;
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+        }
+
+        /* Attribute selector: selects all text inputs */
+        input[type="text"] {
+            border: 2px solid steelblue;
+            padding: 8px;
+            margin: 5px;
+        }
+
+        /* Attribute selector: selects links beginning with https */
+        a[href^="https"] {
+            color: green;
+            font-weight: bold;
+        }
+
+        /* Pseudo-class: changes style when hovering */
+        li:hover {
+            background-color: #dff0ff;
+        }
+
+        /* Pseudo-class: styles an input when focused */
+        input:focus {
+            outline: 3px solid orange;
+            background-color: #fff8dc;
+        }
+
+        /* Pseudo-class: selects the third list item */
+        li:nth-child(3) {
+            color: red;
+            font-weight: bold;
+        }
+
+        /* Pseudo-element: adds content before each heading */
+        h2::before {
+            content: "★ ";
+            color: orange;
+        }
+
+        /* Pseudo-element: adds content after each heading */
+        h2::after {
+            content: " ✓";
+            color: green;
+        }
+
+        /* Descendant combinator: selects paragraphs inside .container */
+        .container p {
+            color: #555;
+        }
+
+        /* Child combinator: selects only direct li children of ul */
+        ul > li {
+            padding: 8px;
+            border-bottom: 1px solid #ddd;
+        }
+
+        /* Adjacent sibling combinator: selects the p immediately after h2 */
+        h2 + p {
+            font-style: italic;
+        }
+
+        /* General sibling combinator: selects all p siblings after h2 */
+        h2 ~ p {
+            line-height: 1.6;
+        }
+
+        /* Additional styling for the form */
+        form {
+            margin-top: 20px;
+        }
+
+        button {
+            padding: 10px 20px;
+            background-color: steelblue;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: darkblue;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Advanced CSS Selectors</h1>
+
+        <h2>Item List</h2>
+
+        <p>This paragraph demonstrates the adjacent sibling selector.</p>
+        <p>This paragraph demonstrates the general sibling selector.</p>
+
+        <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>Python</li>
+        </ul>
+
+        <h2>Useful Links</h2>
+
+        <p>Visit the following websites:</p>
+
+        <ul>
+            <li>
+                <a href="https://www.google.com">Google</a>
+            </li>
+            <li>
+                <a href="https://www.wikipedia.org">Wikipedia</a>
+            </li>
+            <li>
+                <a href="http://example.com">Example (HTTP)</a>
+            </li>
+        </ul>
+
+        <h2>Input Form</h2>
+
+        <form>
+            <label for="name">Name:</label>
+            <input type="text" id="name" placeholder="Enter your name">
+
+            <br><br>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" placeholder="Enter your email">
+
+            <br><br>
+
+            <button type="submit">Submit</button>
+        </form>
+
+    </div>
+
+</body>
+</html>

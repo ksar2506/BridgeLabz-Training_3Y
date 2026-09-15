@@ -1,0 +1,133 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Transformations Showcase</title>
+
+    <style>
+        /* Basic page styling */
+        body {
+            margin: 0;
+            min-height: 100vh;
+            font-family: Arial, sans-serif;
+            background-color: #f2f4f7;
+
+            /* Center the showcase */
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        h1 {
+            color: #333;
+            margin-bottom: 40px;
+        }
+
+        /* Arrange all boxes horizontally */
+        .showcase {
+            display: flex;
+            gap: 40px;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        /* Each box and its label */
+        .item {
+            text-align: center;
+        }
+
+        /* Common box styling */
+        .box {
+            width: 120px;
+            height: 120px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+            border-radius: 10px;
+
+            /* Smooth transformation on hover */
+            transition: all 0.4s ease;
+        }
+
+        /* Rotate transformation */
+        .rotate {
+            background-color: #e74c3c;
+        }
+
+        .rotate:hover {
+            transform: rotate(45deg);
+        }
+
+        /* Scale transformation */
+        .scale {
+            background-color: #3498db;
+        }
+
+        .scale:hover {
+            transform: scale(1.3);
+        }
+
+        /* Translate transformation */
+        .translate {
+            background-color: #2ecc71;
+        }
+
+        .translate:hover {
+            transform: translate(30px, -20px);
+        }
+
+        /* Skew transformation */
+        .skew {
+            background-color: #9b59b6;
+        }
+
+        .skew:hover {
+            transform: skew(20deg, 10deg);
+        }
+
+        /* Labels under each box */
+        .label {
+            margin-top: 20px;
+            font-size: 18px;
+            font-weight: bold;
+            color: #333;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>CSS Transformations Showcase</h1>
+
+    <main class="showcase">
+
+        <section class="item">
+            <div class="box rotate">Rotate</div>
+            <p class="label">rotate()</p>
+        </section>
+
+        <section class="item">
+            <div class="box scale">Scale</div>
+            <p class="label">scale()</p>
+        </section>
+
+        <section class="item">
+            <div class="box translate">Translate</div>
+            <p class="label">translate()</p>
+        </section>
+
+        <section class="item">
+            <div class="box skew">Skew</div>
+            <p class="label">skew()</p>
+        </section>
+
+    </main>
+
+</body>
+</html>
