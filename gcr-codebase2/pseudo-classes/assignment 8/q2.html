@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tooltip Demonstration</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            font-family: Arial, sans-serif;
+            background-color: #f0f4f8;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 50px;
+            flex-wrap: wrap;
+        }
+
+        .tooltip-box {
+            position: relative;
+            display: inline-block;
+            padding: 15px 25px;
+            background-color: #2563eb;
+            color: white;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        /* Tooltip text is positioned above the element */
+        .tooltip-text {
+            position: absolute;
+            bottom: 120%;
+            left: 50%;
+            transform: translateX(-50%);
+
+            background-color: #222;
+            color: white;
+            padding: 8px 12px;
+            border-radius: 5px;
+            white-space: nowrap;
+
+            /* Hidden by default */
+            opacity: 0;
+            visibility: hidden;
+
+            /* Smooth fade-in and fade-out */
+            transition: opacity 0.3s ease-in-out;
+        }
+
+        /* Display tooltip when hovering */
+        .tooltip-box:hover .tooltip-text {
+            opacity: 1;
+            visibility: visible;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="tooltip-box">
+            Home
+            <span class="tooltip-text">Go to Home Page</span>
+        </div>
+
+        <div class="tooltip-box">
+            About
+            <span class="tooltip-text">Learn About Us</span>
+        </div>
+
+        <div class="tooltip-box">
+            Contact
+            <span class="tooltip-text">Get in Touch</span>
+        </div>
+
+    </div>
+
+</body>
+</html>

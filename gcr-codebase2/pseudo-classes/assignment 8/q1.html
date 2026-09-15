@@ -1,0 +1,150 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pseudo-Classes Demo</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f4f8;
+            margin: 0;
+            padding: 30px;
+            color: #222;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        /* Flexbox: Align all examples in one row */
+        .container {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .example {
+            background-color: white;
+            padding: 20px;
+            width: 220px;
+            min-height: 230px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 2px 8px #0002;
+        }
+
+        .example h2 {
+            font-size: 20px;
+            color: #1e3a8a;
+        }
+
+        .example p {
+            font-size: 14px;
+            line-height: 1.5;
+        }
+
+        /* :hover - Changes style when mouse is over the link */
+        .hover-link {
+            color: blue;
+            text-decoration: none;
+        }
+
+        .hover-link:hover {
+            color: red;
+            text-decoration: underline;
+        }
+
+        /* :focus - Applies style when input is selected */
+        .focus-input {
+            padding: 10px;
+            border: 2px solid #ccc;
+            border-radius: 5px;
+            width: 100%;
+        }
+
+        .focus-input:focus {
+            border-color: green;
+            outline: 2px solid lightgreen;
+        }
+
+        /* :active - Applies style while button is being clicked */
+        .active-button {
+            padding: 10px 20px;
+            background-color: #2563eb;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .active-button:active {
+            background-color: darkblue;
+            transform: scale(0.95);
+        }
+
+        /* :nth-child() - Selects specific list items */
+        .list-example {
+            padding: 0;
+            list-style: none;
+        }
+
+        .list-example li {
+            padding: 8px;
+            margin: 4px;
+            background-color: #e5e7eb;
+        }
+
+        .list-example li:nth-child(2) {
+            background-color: #facc15;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>CSS Pseudo-Classes Demonstration</h1>
+
+    <div class="container">
+
+        <section class="example">
+            <h2>:hover</h2>
+            <p>Changes the link color when the mouse hovers over it.</p>
+            <a href="#" class="hover-link">Hover Over Me</a>
+        </section>
+
+        <section class="example">
+            <h2>:focus</h2>
+            <p>Changes the input border when the input is selected.</p>
+            <input type="text" class="focus-input" placeholder="Click here">
+        </section>
+
+        <section class="example">
+            <h2>:active</h2>
+            <p>Changes the button appearance while it is being clicked.</p>
+            <button class="active-button">Click Me</button>
+        </section>
+
+        <section class="example">
+            <h2>:nth-child()</h2>
+            <p>Styles a specific child element, such as the second list item.</p>
+            <ul class="list-example">
+                <li>Item 1</li>
+                <li>Item 2</li>
+                <li>Item 3</li>
+            </ul>
+        </section>
+
+    </div>
+
+</body>
+</html>

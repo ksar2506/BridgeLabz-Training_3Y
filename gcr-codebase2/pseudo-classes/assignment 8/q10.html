@@ -1,0 +1,234 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini User Interface</title>
+
+    <style>
+        /* Apply border-box sizing to all elements */
+        * {
+            box-sizing: border-box;
+        }
+
+        /* Basic page styling */
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #eef2ff;
+            color: #1e293b;
+        }
+
+        /* Flexbox creates the vertical page layout */
+        .page {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* Header */
+        header {
+            background: #3730a3;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        header h1 {
+            margin: 0;
+        }
+
+        /* Main area centers the card */
+        main {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 40px 20px;
+        }
+
+        /* Main card */
+        .card {
+            width: 100%;
+            max-width: 420px;
+            background: white;
+            padding: 30px;
+            border: 1px solid #c7d2fe;
+            border-radius: 16px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+        }
+
+        .card h2 {
+            text-align: center;
+            margin-top: 0;
+        }
+
+        /* Small image */
+        .card img {
+            display: block;
+            width: 100px;
+            height: 100px;
+            object-fit: cover;
+            border-radius: 50%;
+            margin: 0 auto 20px;
+            border: 3px solid #818cf8;
+        }
+
+        /* Form layout */
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        label {
+            font-weight: bold;
+        }
+
+        input {
+            width: 100%;
+            padding: 12px;
+            margin-top: 6px;
+            border: 1px solid #cbd5e1;
+            border-radius: 8px;
+            font-size: 15px;
+            transition: border-color 0.3s, box-shadow 0.3s;
+        }
+
+        /* Focus pseudo-class */
+        input:focus {
+            outline: none;
+            border-color: #6366f1;
+            box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.2);
+        }
+
+        /* Buttons aligned using Flexbox */
+        .buttons {
+            display: flex;
+            gap: 10px;
+            margin-top: 5px;
+        }
+
+        button {
+            flex: 1;
+            padding: 12px;
+            border: none;
+            border-radius: 8px;
+            background: #4f46e5;
+            color: white;
+            font-size: 15px;
+            cursor: pointer;
+            transition: background 0.3s, transform 0.3s;
+        }
+
+        /* Hover pseudo-class */
+        button:hover {
+            background: #3730a3;
+            transform: translateY(-2px);
+        }
+
+        button:focus {
+            outline: 3px solid #a5b4fc;
+            outline-offset: 2px;
+        }
+
+        .reset-btn {
+            background: #64748b;
+        }
+
+        .reset-btn:hover {
+            background: #475569;
+        }
+
+        /* Footer */
+        footer {
+            background: #1e1b4b;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        /* Responsive design */
+        @media (max-width: 450px) {
+            .card {
+                padding: 20px;
+            }
+
+            .buttons {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="page">
+
+        <header>
+            <h1>My Mini UI</h1>
+            <p>A simple and responsive interface</p>
+        </header>
+
+        <main>
+            <section class="card">
+                <img
+                    src="https://placehold.co/100x100/6366f1/ffffff?text=UI"
+                    alt="User interface placeholder image"
+                >
+
+                <h2>Welcome Back!</h2>
+
+                <form action="#" method="post">
+
+                    <div>
+                        <label for="name">Name</label>
+                        <input
+                            type="text"
+                            id="name"
+                            name="name"
+                            placeholder="Enter your name"
+                            required
+                        >
+                    </div>
+
+                    <div>
+                        <label for="email">Email</label>
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="Enter your email"
+                            required
+                        >
+                    </div>
+
+                    <div>
+                        <label for="password">Password</label>
+                        <input
+                            type="password"
+                            id="password"
+                            name="password"
+                            placeholder="Enter your password"
+                            required
+                        >
+                    </div>
+
+                    <div class="buttons">
+                        <button type="submit">Submit</button>
+                        <button type="reset" class="reset-btn">Reset</button>
+                    </div>
+
+                </form>
+            </section>
+        </main>
+
+        <footer>
+            <p>© 2026 My Mini UI. All rights reserved.</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>

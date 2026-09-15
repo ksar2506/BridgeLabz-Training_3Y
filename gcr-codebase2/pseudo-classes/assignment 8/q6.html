@@ -1,0 +1,166 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Animation Demonstration</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            font-family: Arial, sans-serif;
+            background-color: #f1f5f9;
+
+            /* Center all animations horizontally and vertically */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .container {
+            text-align: center;
+            padding: 30px;
+        }
+
+        h1 {
+            color: #1e293b;
+            margin-bottom: 50px;
+        }
+
+        .animation-area {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 60px;
+            flex-wrap: wrap;
+        }
+
+        .box-section,
+        .ball-section,
+        .text-section {
+            width: 180px;
+            min-height: 180px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 25px;
+        }
+
+        /* Animation 1: Moving box from left to right */
+        .moving-box {
+            width: 60px;
+            height: 60px;
+            background-color: #2563eb;
+            border-radius: 8px;
+
+            animation-name: moveBox;
+            animation-duration: 3s;
+            animation-timing-function: ease-in-out;
+            animation-iteration-count: infinite;
+            animation-direction: alternate;
+        }
+
+        @keyframes moveBox {
+            from {
+                transform: translateX(-40px);
+            }
+
+            to {
+                transform: translateX(40px);
+            }
+        }
+
+        /* Animation 2: Bouncing ball */
+        .bouncing-ball {
+            width: 60px;
+            height: 60px;
+            background-color: #ef4444;
+            border-radius: 50%;
+
+            animation-name: bounceBall;
+            animation-duration: 1.5s;
+            animation-timing-function: ease-in-out;
+            animation-iteration-count: infinite;
+            animation-direction: alternate;
+        }
+
+        @keyframes bounceBall {
+            from {
+                transform: translateY(-30px);
+            }
+
+            to {
+                transform: translateY(30px);
+            }
+        }
+
+        /* Animation 3: Color-changing text */
+        .color-text {
+            font-size: 22px;
+            font-weight: bold;
+
+            animation-name: changeColor;
+            animation-duration: 3s;
+            animation-timing-function: ease-in-out;
+            animation-iteration-count: infinite;
+            animation-direction: alternate;
+            animation-delay: 0.5s;
+        }
+
+        @keyframes changeColor {
+            0% {
+                color: #2563eb;
+            }
+
+            50% {
+                color: #16a34a;
+            }
+
+            100% {
+                color: #dc2626;
+            }
+        }
+
+        h2 {
+            font-size: 18px;
+            color: #334155;
+        }
+    </style>
+</head>
+
+<body>
+
+    <main class="container">
+
+        <h1>CSS Animation Demonstration</h1>
+
+        <div class="animation-area">
+
+            <section class="box-section">
+                <div class="moving-box"></div>
+                <h2>Moving Box</h2>
+            </section>
+
+            <section class="ball-section">
+                <div class="bouncing-ball"></div>
+                <h2>Bouncing Ball</h2>
+            </section>
+
+            <section class="text-section">
+                <div class="color-text">Hello CSS!</div>
+                <h2>Color Changing Text</h2>
+            </section>
+
+        </div>
+
+    </main>
+
+</body>
+</html>

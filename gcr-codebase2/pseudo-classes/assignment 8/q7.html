@@ -1,0 +1,121 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UI Components</title>
+
+    <style>
+        /* Page background with a soft gradient */
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #dbeafe, #f3e8ff);
+        }
+
+        /* Main card container using Flexbox */
+        .container {
+            width: 90%;
+            max-width: 500px;
+            padding: 30px;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            background-color: white;
+            border-radius: 15px;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+        }
+
+        h1 {
+            text-align: center;
+            color: #1e293b;
+        }
+
+        /* Consistent styling for inputs and dropdown */
+        input,
+        select,
+        button {
+            padding: 12px;
+            border: 1px solid #cbd5e1;
+            border-radius: 8px;
+            font-size: 16px;
+        }
+
+        /* Highlight elements when focused */
+        input:focus,
+        select:focus {
+            outline: 2px solid #6366f1;
+            border-color: #6366f1;
+        }
+
+        /* Search bar */
+        input {
+            width: 100%;
+            box-sizing: border-box;
+        }
+
+        /* Buttons aligned using Flexbox */
+        .buttons {
+            display: flex;
+            gap: 10px;
+        }
+
+        button {
+            flex: 1;
+            color: white;
+            background-color: #4f46e5;
+            border: none;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        /* Hover effect for buttons */
+        button:hover {
+            background-color: #3730a3;
+            transform: translateY(-2px);
+        }
+
+        /* Active effect when button is pressed */
+        button:active {
+            transform: scale(0.97);
+        }
+
+        label {
+            font-weight: bold;
+            color: #334155;
+        }
+    </style>
+</head>
+
+<body>
+
+    <main class="container">
+        <h1>UI Components</h1>
+
+        <!-- Search bar -->
+        <input type="search" placeholder="Search here...">
+
+        <!-- Dropdown menu -->
+        <label for="category">Choose a category:</label>
+
+        <select id="category">
+            <option value="">Select Category</option>
+            <option value="design">Design</option>
+            <option value="development">Development</option>
+            <option value="marketing">Marketing</option>
+        </select>
+
+        <!-- Buttons -->
+        <div class="buttons">
+            <button type="button">Submit</button>
+            <button type="button">Cancel</button>
+        </div>
+    </main>
+
+</body>
+</html>

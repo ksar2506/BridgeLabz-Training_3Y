@@ -1,0 +1,148 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Selectors Practice</title>
+
+    <style>
+        /* Element selector: Styles all paragraph elements */
+        p {
+            font-size: 17px;
+            line-height: 1.6;
+        }
+
+        /* Class selector: Styles elements with class="highlight" */
+        .highlight {
+            background-color: #fef08a;
+            padding: 5px;
+        }
+
+        /* ID selector: Styles the element with id="main-title" */
+        #main-title {
+            color: #1e3a8a;
+            text-align: center;
+        }
+
+        /* Attribute selector: Selects inputs with type="text" */
+        input[type="text"] {
+            border: 2px solid #2563eb;
+            padding: 8px;
+            border-radius: 5px;
+        }
+
+        /* Attribute selector: Selects links starting with https */
+        a[href^="https"] {
+            color: green;
+        }
+
+        /* Descendant combinator: Selects all p inside .content */
+        .content p {
+            margin: 10px 0;
+        }
+
+        /* Child combinator (>):
+           Selects only direct li children of .menu */
+        .menu > li {
+            color: #7c3aed;
+            font-weight: bold;
+        }
+
+        /* Adjacent sibling (+):
+           Selects the first p immediately after h2 */
+        h2 + p {
+            color: #dc2626;
+        }
+
+        /* General sibling (~):
+           Selects all p siblings after h2 */
+        h2 ~ p {
+            border-left: 3px solid #f59e0b;
+            padding-left: 10px;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f1f5f9;
+        }
+
+        header {
+            background-color: #1e293b;
+            color: white;
+            padding: 20px;
+        }
+
+        main {
+            padding: 25px;
+            max-width: 900px;
+            margin: auto;
+            background-color: white;
+        }
+
+        section {
+            margin-bottom: 30px;
+        }
+
+        footer {
+            text-align: center;
+            background-color: #1e293b;
+            color: white;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1 id="main-title">CSS Selectors Practice Page</h1>
+    </header>
+
+    <main>
+
+        <section class="content">
+            <h2>Element and Class Selectors</h2>
+
+            <p>This paragraph is styled using an element selector.</p>
+
+            <p class="highlight">
+                This paragraph uses a class selector.
+            </p>
+        </section>
+
+        <section>
+            <h2>Attribute Selectors</h2>
+
+            <input type="text" placeholder="Text input">
+
+            <p>
+                Visit
+                <a href="https://example.com">Example Website</a>
+            </p>
+        </section>
+
+        <section>
+            <h2>Combinator Selectors</h2>
+
+            <ul class="menu">
+                <li>Home</li>
+                <li>About</li>
+                <li>Contact</li>
+            </ul>
+
+            <h2>Sibling Examples</h2>
+
+            <p>This is the first paragraph after h2.</p>
+            <p>This is another paragraph sibling.</p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 CSS Selectors Practice</p>
+    </footer>
+
+</body>
+</html>
