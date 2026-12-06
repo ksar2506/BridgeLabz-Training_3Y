@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Dashboard Summary</title>
+  <style>
+    /* Base Reset */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #f1f5f9;
+      color: #1e293b;
+      line-height: 1.6;
+    }
+
+    /* Load Animation */
+    @keyframes slideFadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(16px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* Dashboard Grid Layout: Header, Sidebar, Main Content */
+    .dashboard {
+      display: grid;
+      grid-template-columns: 240px 1fr;
+      grid-template-rows: auto 1fr;
+      grid-template-areas:
+        "header header"
+        "sidebar main";
+      min-height: 100vh;
+    }
+
+    .dash-header {
+      grid-area: header;
+      background-color: #0f172a;
+      color: #ffffff;
+      padding: 1.25rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .dash-sidebar {
+      grid-area: sidebar;
+      background-color: #1e293b;
+      color: #e2e8f0;
+      padding: 1.5rem;
+    }
+
+    .dash-sidebar h2 {
+      font-size: 1rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #94a3b8;
+      margin-bottom: 1rem;
+    }
+
+    .sidebar-nav {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+
+    .sidebar-nav a {
+      color: #e2e8f0;
+      text-decoration: none;
+      display: block;
+      padding: 0.5rem 0.75rem;
+      border-radius: 6px;
+      transition: background-color 0.25s ease;
+    }
+
+    .sidebar-nav a:hover {
+      background-color: #334155;
+      color: #38bdf8;
+    }
+
+    /* Main Content & Cards */
+    .dash-main {
+      grid-area: main;
+      padding: 2rem;
+    }
+
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.5rem;
+      animation: slideFadeIn 0.8s ease forwards;
+    }
+
+    .dash-card {
+      background-color: #ffffff;
+      padding: 1.75rem;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(15, 23, 42, 0.08);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .dash-card h3 {
+      margin-bottom: 0.6rem;
+      color: #0f172a;
+    }
+
+    .dash-card a {
+      display: inline-block;
+      margin-top: 0.75rem;
+      color: #2563eb;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    /* Hover: Scale up slightly with shadow */
+    .dash-card:hover {
+      transform: scale(1.03);
+      box-shadow: 0 12px 24px rgba(15, 23, 42, 0.16);
+    }
+
+    /* Below 750px: Sidebar shifts to top, content stacks below */
+    @media (max-width: 750px) {
+      .dashboard {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+          "header"
+          "sidebar"
+          "main";
+      }
+
+      .sidebar-nav {
+        flex-direction: row;
+        flex-wrap: wrap;
+      }
+
+      .cards-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="dashboard">
+    <!-- Header -->
+    <header class="dash-header">
+      <h1>Responsive CSS Dashboard</h1>
+      <span>Assignment 9</span>
+    </header>
+
+    <!-- Sidebar -->
+    <aside class="dash-sidebar" aria-label="Dashboard navigation">
+      <h2>Topics</h2>
+      <nav>
+        <ul class="sidebar-nav">
+          <li><a href="#filters">Filters</a></li>
+          <li><a href="#typography">Typography</a></li>
+          <li><a href="#media-queries">Media Queries</a></li>
+          <li><a href="#cheatsheet">Cheat Sheet</a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="dash-main">
+      <section class="cards-grid" aria-label="Dashboard summary cards">
+        <article id="filters" class="dash-card">
+          <h3>Filters</h3>
+          <p>Apply visual effects like <code>blur()</code>, <code>grayscale()</code>, <code>sepia()</code>, and <code>contrast()</code> with smooth hover transitions.</p>
+        </article>
+
+        <article id="typography" class="dash-card">
+          <h3>Typography</h3>
+          <p>Scale headings and body text fluidly across devices using relative units and <code>clamp()</code>.</p>
+        </article>
+
+        <article id="media-queries" class="dash-card">
+          <h3>Media Queries</h3>
+          <p>Adapt multi-column grids and Flexbox containers cleanly at tablet and mobile breakpoints.</p>
+        </article>
+
+        <article id="cheatsheet" class="dash-card">
+          <h3>Cheat Sheet Links</h3>
+          <p>Quick reference guides for CSS Grid, Flexbox, Filters, and Responsive Breakpoints.</p>
+          <a href="responsive-css-cheat-sheet.html">Open Cheat Sheet &rarr;</a>
+        </article>
+      </section>
+    </main>
+  </div>
+
+</body>
+</html>

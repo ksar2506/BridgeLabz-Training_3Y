@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Design Principles Summary</title>
+  <style>
+    /* Base Reset */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #f1f5f9;
+      color: #1e293b;
+      line-height: 1.6;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .site-header,
+    .site-footer {
+      text-align: center;
+      padding: 1.5rem 1rem;
+      background-color: #0f172a;
+      color: #ffffff;
+    }
+
+    .site-footer {
+      margin-top: auto;
+      color: #cbd5e1;
+    }
+
+    main {
+      width: 100%;
+      max-width: 1150px;
+      margin: 2.5rem auto;
+      padding: 0 1.25rem;
+      flex: 1;
+      display: flex;
+      align-items: center;
+    }
+
+    /* 3-Column CSS Grid */
+    .principles-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+      width: 100%;
+    }
+
+    .principle-box {
+      background-color: #ffffff;
+      padding: 1.75rem;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.08);
+      transition: background 0.35s ease, color 0.35s ease, transform 0.35s ease;
+    }
+
+    .principle-box h2 {
+      margin-bottom: 0.75rem;
+      color: #0f172a;
+      transition: color 0.35s ease;
+    }
+
+    .principle-box p {
+      margin-bottom: 1rem;
+    }
+
+    .principle-box pre {
+      background-color: #f1f5f9;
+      color: #0f172a;
+      padding: 0.85rem;
+      border-radius: 6px;
+      font-size: 0.85rem;
+      overflow-x: auto;
+      transition: background-color 0.35s ease, color 0.35s ease;
+    }
+
+    /* Hover: Background Gradient & Text Color Change */
+    .principle-box:hover {
+      background: linear-gradient(135deg, #2563eb, #7c3aed);
+      color: #ffffff;
+      transform: translateY(-5px);
+    }
+
+    .principle-box:hover h2 {
+      color: #ffffff;
+    }
+
+    .principle-box:hover pre {
+      background-color: rgba(255, 255, 255, 0.18);
+      color: #ffffff;
+    }
+
+    /* Below 600px: Single-Column Layout */
+    @media (max-width: 600px) {
+      .principles-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="site-header">
+    <h1>Core Principles of Responsive Design</h1>
+  </header>
+
+  <main>
+    <section class="principles-grid" aria-label="Responsive design principles">
+      <article class="principle-box">
+        <h2>Fluid Layouts</h2>
+        <p>Use relative units like percentages, <code>fr</code>, or <code>rem</code> so containers resize smoothly with the viewport.</p>
+        <pre><code>.container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}</code></pre>
+      </article>
+
+      <article class="principle-box">
+        <h2>Flexible Media</h2>
+        <p>Prevent images and videos from overflowing their containers by constraining their maximum width.</p>
+        <pre><code>img {
+  max-width: 100%;
+  height: auto;
+}</code></pre>
+      </article>
+
+      <article class="principle-box">
+        <h2>Breakpoints</h2>
+        <p>Apply media queries at specific screen widths to reorganize layouts for tablets and phones.</p>
+        <pre><code>@media (max-width: 600px) {
+  .container {
+    grid-template-columns: 1fr;
+  }
+}</code></pre>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Assignment 9 &mdash; Responsive Design Principles Summary</p>
+  </footer>
+
+</body>
+</html>

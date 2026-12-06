@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Filter Comparison Layout</title>
+  <style>
+    /* Base Reset */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #f4f6f8;
+      color: #1f2937;
+      line-height: 1.6;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .site-header,
+    .site-footer {
+      text-align: center;
+      padding: 1.5rem 1rem;
+      background-color: #111827;
+      color: #ffffff;
+    }
+
+    .site-header p {
+      color: #d1d5db;
+      margin-top: 0.35rem;
+    }
+
+    .site-footer {
+      margin-top: auto;
+      color: #d1d5db;
+    }
+
+    main {
+      width: 100%;
+      max-width: 1050px;
+      margin: 2.5rem auto;
+      padding: 0 1.25rem;
+      flex: 1;
+      display: flex;
+      align-items: center;
+    }
+
+    /* Side-by-Side Comparison on Desktop */
+    .comparison-container {
+      display: flex;
+      gap: 1.5rem;
+      width: 100%;
+    }
+
+    .comparison-card {
+      flex: 1;
+      background-color: #ffffff;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+    }
+
+    .comparison-card img {
+      width: 100%;
+      height: 320px;
+      object-fit: cover;
+      display: block;
+    }
+
+    /* Right Image with CSS Filter */
+    .filtered-image {
+      filter: contrast(170%) brightness(120%);
+      transition: filter 0.5s ease;
+    }
+
+    /* Smoothly fade away filter on hover */
+    .filtered-image:hover {
+      filter: none;
+    }
+
+    .comparison-card figcaption {
+      padding: 1rem;
+      text-align: center;
+      font-weight: 600;
+      background-color: #ffffff;
+    }
+
+    /* Below 700px: Stack vertically with captions */
+    @media (max-width: 700px) {
+      .comparison-container {
+        flex-direction: column;
+      }
+
+      .comparison-card img {
+        height: 240px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="site-header">
+    <h1>Before &amp; After Filter Comparison</h1>
+    <p>Hover over the right image to smoothly remove the CSS filter.</p>
+  </header>
+
+  <main>
+    <section class="comparison-container" aria-label="Before and after image comparison">
+      <!-- Left: Original Image -->
+      <figure class="comparison-card">
+        <img src="https://picsum.photos/id/1015/700/450" alt="Original river valley landscape">
+        <figcaption>Before &mdash; Original Image (No Filter)</figcaption>
+      </figure>
+
+      <!-- Right: Filtered Image -->
+      <figure class="comparison-card">
+        <img src="https://picsum.photos/id/1015/700/450" alt="Filtered river valley landscape" class="filtered-image">
+        <figcaption>After &mdash; Contrast &amp; Brightness Filter (Hover to Reveal)</figcaption>
+      </figure>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Assignment 9 &mdash; Filter Comparison Layout</p>
+  </footer>
+
+</body>
+</html>

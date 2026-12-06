@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Filter Cards with Animation</title>
+  <style>
+    /* Base Reset */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #f3f4f6;
+      color: #1f2937;
+      line-height: 1.6;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .site-header,
+    .site-footer {
+      text-align: center;
+      padding: 1.5rem 1rem;
+      background-color: #1f2937;
+      color: #ffffff;
+    }
+
+    .site-header p {
+      color: #d1d5db;
+      margin-top: 0.35rem;
+    }
+
+    .site-footer {
+      margin-top: auto;
+      color: #d1d5db;
+    }
+
+    main {
+      width: 100%;
+      max-width: 1100px;
+      margin: 2.5rem auto;
+      padding: 0 1.25rem;
+    }
+
+    /* Fade-in Keyframe Animation on Page Load */
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* Flexbox Profile Cards */
+    .profile-container {
+      display: flex;
+      gap: 1.5rem;
+      justify-content: center;
+    }
+
+    .profile-card {
+      flex: 1;
+      background-color: #ffffff;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      animation: fadeIn 0.8s ease forwards;
+      transition: transform 0.35s ease, box-shadow 0.35s ease;
+    }
+
+    .profile-card img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      display: block;
+      transition: filter 0.35s ease;
+    }
+
+    /* Initial Image Filters */
+    .grayscale-img {
+      filter: grayscale(100%);
+    }
+
+    .sepia-img {
+      filter: sepia(100%);
+    }
+
+    .card-body {
+      padding: 1.25rem;
+    }
+
+    .card-body h2 {
+      margin-bottom: 0.5rem;
+      color: #111827;
+    }
+
+    /* Hover: Remove filter & lift card */
+    .profile-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 12px 24px rgba(0, 0, 0, 0.16);
+    }
+
+    .profile-card:hover img {
+      filter: none;
+    }
+
+    /* Stack vertically below 800px */
+    @media (max-width: 800px) {
+      .profile-container {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="site-header">
+    <h1>Team Profile Cards</h1>
+    <p>Hover over a card to remove the image filter and lift the card.</p>
+  </header>
+
+  <main>
+    <section class="profile-container" aria-label="Team profiles">
+      <article class="profile-card">
+        <img src="https://picsum.photos/id/1005/500/350" alt="Aarav Sharma" class="grayscale-img">
+        <div class="card-body">
+          <h2>Aarav Sharma</h2>
+          <p>Frontend Developer specializing in responsive layouts and accessible UI systems.</p>
+        </div>
+      </article>
+
+      <article class="profile-card">
+        <img src="https://picsum.photos/id/1011/500/350" alt="Meera Nair" class="sepia-img">
+        <div class="card-body">
+          <h2>Meera Nair</h2>
+          <p>UI/UX Designer focused on clean typography, visual hierarchy, and micro-interactions.</p>
+        </div>
+      </article>
+
+      <article class="profile-card">
+        <img src="https://picsum.photos/id/1027/500/350" alt="Rohan Verma" class="grayscale-img">
+        <div class="card-body">
+          <h2>Rohan Verma</h2>
+          <p>Full-Stack Engineer building fast, scalable web applications with modern CSS.</p>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Assignment 9 &mdash; Filter Cards with Animation</p>
+  </footer>
+
+</body>
+</html>

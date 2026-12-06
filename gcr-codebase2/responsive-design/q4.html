@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Typography</title>
+  <style>
+    /* Base Reset */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Georgia, "Times New Roman", serif;
+      background-color: #fafafa;
+      color: #1f2937;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .site-header,
+    .site-footer {
+      text-align: center;
+      padding: 1rem;
+      background-color: #111827;
+      color: #f9fafb;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .site-footer {
+      margin-top: auto;
+    }
+
+    /* Centered Typography Section */
+    main {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 3rem 1.5rem;
+    }
+
+    .typography-section {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 2.5rem 2rem;
+      text-align: center;
+      background-color: #ffffff;
+      border-radius: 12px;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+    }
+
+    /* Fluid Typography with clamp() */
+    h1 {
+      font-size: clamp(1.5rem, 4vw, 3rem);
+      line-height: 1.25;
+      margin-bottom: 1.25rem;
+      color: #111827;
+    }
+
+    p {
+      font-size: clamp(1rem, 2vw, 1.5rem);
+      line-height: 1.6;
+      color: #374151;
+    }
+
+    /* Below 700px: Adjust line-height and spacing */
+    @media (max-width: 700px) {
+      main {
+        padding: 1.5rem 1rem;
+      }
+
+      .typography-section {
+        padding: 1.75rem 1.25rem;
+      }
+
+      h1 {
+        line-height: 1.35;
+        margin-bottom: 1rem;
+      }
+
+      p {
+        line-height: 1.8;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="site-header">
+    <span>Fluid Type Demo</span>
+  </header>
+
+  <main>
+    <section class="typography-section">
+      <h1>Fluid Typography with CSS <code>clamp()</code></h1>
+      <p>
+        Responsive typography allows headings and body text to scale smoothly between a
+        minimum and maximum size based on the viewport width. By combining relative units
+        with <code>clamp()</code>, text stays legible on phones and proportional on large
+        desktop monitors without needing dozens of font-size breakpoints.
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Assignment 9 &mdash; Responsive Typography</p>
+  </footer>
+
+</body>
+</html>

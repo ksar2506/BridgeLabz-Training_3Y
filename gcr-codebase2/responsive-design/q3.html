@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Cards with Media Queries</title>
+  <style>
+    /* Base Reset */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #f1f5f9;
+      color: #1e293b;
+      line-height: 1.6;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .page-header,
+    .page-footer {
+      text-align: center;
+      padding: 1.5rem 1rem;
+      background-color: #1e293b;
+      color: #ffffff;
+    }
+
+    .page-footer {
+      margin-top: auto;
+      color: #cbd5e1;
+    }
+
+    main {
+      width: 100%;
+      max-width: 1200px;
+      margin: 2.5rem auto;
+      padding: 0 1.25rem;
+    }
+
+    /* Desktop: 4 Columns */
+    .cards-container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .card {
+      flex: 1 1 calc(25% - 20px);
+      background-color: #ffffff;
+      padding: 1.75rem;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+      transition: background-color 0.3s ease, color 0.3s ease;
+    }
+
+    .card h2 {
+      margin-bottom: 0.6rem;
+    }
+
+    /* Change background color on hover */
+    .card:hover {
+      background-color: #2563eb;
+      color: #ffffff;
+    }
+
+    /* Tablet (max-width: 900px): 2 Columns */
+    @media (max-width: 900px) {
+      .card {
+        flex: 1 1 calc(50% - 20px);
+      }
+    }
+
+    /* Mobile (max-width: 600px): 1 Column */
+    @media (max-width: 600px) {
+      .card {
+        flex: 1 1 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="page-header">
+    <h1>Responsive Cards with Media Queries</h1>
+    <p>4 columns on Desktop &bull; 2 columns on Tablet (&le; 900px) &bull; 1 column on Mobile (&le; 600px)</p>
+  </header>
+
+  <main>
+    <section class="cards-container" aria-label="Responsive card grid">
+      <article class="card">
+        <h2>Card One</h2>
+        <p>Hover over this card to see the background color transition smoothly.</p>
+      </article>
+
+      <article class="card">
+        <h2>Card Two</h2>
+        <p>Flexbox with flex-wrap makes breakpoint column switching clean and predictable.</p>
+      </article>
+
+      <article class="card">
+        <h2>Card Three</h2>
+        <p>Equal spacing and padding keep the layout balanced across all viewports.</p>
+      </article>
+
+      <article class="card">
+        <h2>Card Four</h2>
+        <p>Resize your browser window to test the 900px and 600px breakpoints.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="page-footer">
+    <p>Assignment 9 &mdash; Responsive Cards with Media Queries</p>
+  </footer>
+
+</body>
+</html>

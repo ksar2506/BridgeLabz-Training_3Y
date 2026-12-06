@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Image Filter Gallery</title>
+  <style>
+    /* Base Reset */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #f4f6f8;
+      color: #1f2933;
+      line-height: 1.6;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* Header & Footer */
+    .site-header {
+      text-align: center;
+      padding: 2rem 1rem 1rem;
+      background-color: #1f2933;
+      color: #ffffff;
+    }
+
+    .site-header p {
+      color: #d9e2ec;
+      margin-top: 0.4rem;
+    }
+
+    .site-footer {
+      text-align: center;
+      padding: 1rem;
+      margin-top: auto;
+      background-color: #1f2933;
+      color: #d9e2ec;
+    }
+
+    /* CSS Grid Gallery */
+    main {
+      width: 100%;
+      max-width: 1100px;
+      margin: 2rem auto;
+      padding: 0 1.25rem;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .gallery-item {
+      background-color: #ffffff;
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      display: block;
+      transition: filter 0.4s ease;
+    }
+
+    .gallery-item figcaption {
+      padding: 0.85rem;
+      text-align: center;
+      font-weight: 600;
+    }
+
+    /* Individual CSS Filters */
+    .filter-blur { filter: blur(4px); }
+    .filter-grayscale { filter: grayscale(100%); }
+    .filter-sepia { filter: sepia(100%); }
+    .filter-brightness { filter: brightness(150%); }
+    .filter-contrast { filter: contrast(180%); }
+    .filter-hue-rotate { filter: hue-rotate(120deg); }
+
+    /* Remove filter on hover */
+    .gallery-item:hover img {
+      filter: none;
+    }
+
+    /* Stack in 1 column below 600px */
+    @media (max-width: 600px) {
+      .gallery {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="site-header">
+    <h1>Responsive Image Filter Gallery</h1>
+    <p>Hover over any image to remove its CSS filter effect.</p>
+  </header>
+
+  <main>
+    <section class="gallery" aria-label="Filtered image gallery">
+      <figure class="gallery-item">
+        <img src="https://picsum.photos/id/1015/600/400" alt="River valley" class="filter-blur">
+        <figcaption>Blur Filter (<code>blur(4px)</code>)</figcaption>
+      </figure>
+
+      <figure class="gallery-item">
+        <img src="https://picsum.photos/id/1018/600/400" alt="Mountain landscape" class="filter-grayscale">
+        <figcaption>Grayscale Filter (<code>grayscale(100%)</code>)</figcaption>
+      </figure>
+
+      <figure class="gallery-item">
+        <img src="https://picsum.photos/id/1025/600/400" alt="Pug in blanket" class="filter-sepia">
+        <figcaption>Sepia Filter (<code>sepia(100%)</code>)</figcaption>
+      </figure>
+
+      <figure class="gallery-item">
+        <img src="https://picsum.photos/id/1039/600/400" alt="Forest waterfall" class="filter-brightness">
+        <figcaption>Brightness Filter (<code>brightness(150%)</code>)</figcaption>
+      </figure>
+
+      <figure class="gallery-item">
+        <img src="https://picsum.photos/id/1043/600/400" alt="Misty pine forest" class="filter-contrast">
+        <figcaption>Contrast Filter (<code>contrast(180%)</code>)</figcaption>
+      </figure>
+
+      <figure class="gallery-item">
+        <img src="https://picsum.photos/id/1050/600/400" alt="Coastal cliffs" class="filter-hue-rotate">
+        <figcaption>Hue-Rotate Filter (<code>hue-rotate(120deg)</code>)</figcaption>
+      </figure>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Assignment 9 &mdash; Responsive Image Filter Gallery</p>
+  </footer>
+
+</body>
+</html>

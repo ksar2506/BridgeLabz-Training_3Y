@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive CSS Cheat Sheet</title>
+  <style>
+    /* Base Reset */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #f8fafc;
+      color: #1e293b;
+      line-height: 1.6;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .site-header,
+    .site-footer {
+      text-align: center;
+      padding: 1.5rem 1rem;
+      background-color: #0f172a;
+      color: #ffffff;
+    }
+
+    .site-header p {
+      color: #cbd5e1;
+      margin-top: 0.35rem;
+    }
+
+    .site-footer {
+      margin-top: auto;
+      color: #cbd5e1;
+    }
+
+    main {
+      width: 100%;
+      max-width: 1150px;
+      margin: 2rem auto;
+      padding: 0 1.25rem;
+    }
+
+    /* Large Screens: 3-Column CSS Grid */
+    .cheatsheet-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+    }
+
+    .topic-box {
+      background-color: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 10px;
+      padding: 1.5rem;
+      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.06);
+    }
+
+    .topic-box h2 {
+      font-size: 1.2rem;
+      color: #0f172a;
+      margin-bottom: 0.6rem;
+      padding-bottom: 0.4rem;
+      border-bottom: 2px solid #38bdf8;
+    }
+
+    .topic-box code {
+      background-color: #f1f5f9;
+      padding: 0.1rem 0.35rem;
+      border-radius: 4px;
+      font-size: 0.9em;
+    }
+
+    /* Medium Screens: 2 Columns */
+    @media (max-width: 960px) {
+      .cheatsheet-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    /* Small Screens (below 700px): Stacked Key-Value Rows */
+    @media (max-width: 700px) {
+      .cheatsheet-grid {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+      }
+
+      .topic-box {
+        display: grid;
+        grid-template-columns: 130px 1fr;
+        align-items: start;
+        gap: 1rem;
+        padding: 1rem;
+      }
+
+      .topic-box h2 {
+        margin-bottom: 0;
+        padding-bottom: 0;
+        border-bottom: none;
+        border-right: 2px solid #38bdf8;
+        padding-right: 0.75rem;
+        font-size: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="site-header">
+    <h1>Responsive CSS Cheat Sheet</h1>
+    <p>Key concepts, properties, and examples for modern responsive design.</p>
+  </header>
+
+  <main>
+    <section class="cheatsheet-grid" aria-label="Responsive CSS topics">
+      <article class="topic-box">
+        <h2>Filters</h2>
+        <p>
+          Apply visual effects like <code>blur()</code>, <code>grayscale()</code>,
+          <code>sepia()</code>, and <code>brightness()</code> directly to images or elements.
+          Example: <code>filter: grayscale(100%);</code>
+        </p>
+      </article>
+
+      <article class="topic-box">
+        <h2>Media Queries</h2>
+        <p>
+          Apply conditional CSS rules based on viewport width, orientation, or device features.
+          Example: <code>@media (max-width: 700px) { ... }</code>
+        </p>
+      </article>
+
+      <article class="topic-box">
+        <h2>Responsive Design</h2>
+        <p>
+          Combine fluid grids, Flexbox, and flexible media so layouts adapt seamlessly across
+          mobile, tablet, and desktop screens.
+        </p>
+      </article>
+
+      <article class="topic-box">
+        <h2>Typography</h2>
+        <p>
+          Use relative units (<code>rem</code>, <code>vw</code>) and <code>clamp()</code>
+          for fluid text sizing. Example: <code>font-size: clamp(1rem, 2vw, 1.5rem);</code>
+        </p>
+      </article>
+
+      <article class="topic-box">
+        <h2>CSS Grid</h2>
+        <p>
+          Two-dimensional layout system for rows and columns. Example:
+          <code>grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));</code>
+        </p>
+      </article>
+
+      <article class="topic-box">
+        <h2>Flexbox</h2>
+        <p>
+          One-dimensional layout model ideal for aligning items in a row or column with
+          <code>justify-content</code>, <code>align-items</code>, and <code>flex-wrap</code>.
+        </p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Assignment 9 &mdash; Responsive CSS Cheat Sheet</p>
+  </footer>
+
+</body>
+</html>
