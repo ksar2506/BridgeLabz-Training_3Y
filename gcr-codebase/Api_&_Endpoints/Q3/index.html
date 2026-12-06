@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task Manager</title>
+  <style>
+    body { font-family: Arial; margin: 25px; }
+    li { margin: 10px 0; padding: 8px; border-bottom: 1px solid #ddd; }
+  </style>
+</head>
+<body>
+  <header><h1>Task Manager</h1></header>
+  <main>
+    <label for="filter">Filter tasks:</label>
+    <select id="filter">
+      <option value="all">All Tasks</option>
+      <option value="low">Low Priority</option>
+      <option value="medium">Medium Priority</option>
+      <option value="high">High Priority</option>
+      <option value="completed">Completed</option>
+    </select>
+    <ul id="tasks"></ul>
+    <p id="msg"></p>
+  </main>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="Q3.js"></script>
+</body>
+</html>

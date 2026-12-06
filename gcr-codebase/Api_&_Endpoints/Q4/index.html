@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Multi API Dashboard</title>
+  <style>
+    body { font-family: Arial; margin: 25px; }
+    .cards { display: flex; gap: 15px; flex-wrap: wrap; }
+    .card { border: 1px solid #ddd; padding: 20px; min-width: 140px; }
+    .number { font-size: 28px; }
+    .skeleton { color: #999; }
+  </style>
+</head>
+<body>
+  <header><h1>Dashboard</h1></header>
+  <main>
+    <p id="warning" style="color:#b66"></p>
+    <div class="cards">
+      <section class="card"><h3>Total Users</h3><p id="users" class="number skeleton">...</p></section>
+      <section class="card"><h3>Total Orders</h3><p id="orders" class="number skeleton">...</p></section>
+      <section class="card"><h3>Total Products</h3><p id="products" class="number skeleton">...</p></section>
+    </div>
+  </main>
+  <script src="Q4.js"></script>
+</body>
+</html>

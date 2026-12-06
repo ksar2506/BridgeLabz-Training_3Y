@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Multi jQuery Widgets</title>
+  <style>
+    body { font-family: Arial; padding: 20px; }
+    .widget { border: 1px solid #aaa; padding: 15px; margin: 10px 0; }
+    .active { background: #d8f1ff; }
+    #modal { display: none; background: #eee; padding: 15px; }
+  </style>
+</head>
+<body>
+  <header><h1>Dashboard</h1></header>
+  <main>
+    <section class="widget" title="This is the sales widget">Sales Widget</section>
+    <section class="widget" title="This is the news widget">News Widget</section>
+    <section class="widget" title="This is the tasks widget">Tasks Widget</section>
+    <section class="widget" title="This is the weather widget">Weather Widget</section>
+    <section class="widget" title="This is the profile widget">Profile Widget</section>
+    <button id="notice">Show Notification</button>
+    <div id="modal">New dashboard notification <button id="close">Close</button></div>
+    <p id="slide">Carousel item 1</p>
+  </main>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script>
+    var jq1 = jQuery.noConflict();
+  </script>
+  <script src="https://code.jquery.com/jquery-2.2.4.min.js"></script>
+  <script>
+    var jq2 = jQuery.noConflict();
+  </script>
+  <script src="Q9.js"></script>
+</body>
+</html>

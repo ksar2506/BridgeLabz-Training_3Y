@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Highlight</title>
+  <style>
+    body { font-family: Arial; padding: 20px; }
+    .products { display: flex; gap: 15px; flex-wrap: wrap; }
+    .product { border: 1px solid #aaa; padding: 15px; width: 170px; }
+    .active { background: #d9f2ff; }
+    .selected { color: #d11; font-weight: bold; }
+    [data-discount] { border: 2px solid orange; }
+    .details { display: none; color: #555; }
+  </style>
+</head>
+<body>
+  <header><h1>Products</h1></header>
+  <main class="products">
+    <article class="product" data-stock="yes"><h3>Headphones</h3><p>₹1200</p><p class="details">Wireless, noise reduction</p><button class="fav">♡ Favorite</button></article>
+    <article class="product" data-stock="no"><h3>Keyboard</h3><p>₹900</p><p class="details">Mechanical keys</p><button class="fav">♡ Favorite</button></article>
+    <article class="product" data-discount="20" data-stock="yes"><h3>Mouse</h3><p>₹500</p><p class="details">Ergonomic design</p><button class="fav">♡ Favorite</button></article>
+    <article class="product" data-discount="10" data-stock="yes"><h3>Speaker</h3><p>₹1800</p><p class="details">Portable speaker</p><button class="fav">♡ Favorite</button></article>
+    <article class="product" data-stock="yes"><h3>Webcam</h3><p>₹1500</p><p class="details">Full HD camera</p><button class="fav">♡ Favorite</button></article>
+  </main>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="Q2.js"></script>
+</body>
+</html>

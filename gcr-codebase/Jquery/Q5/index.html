@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Team Directory</title>
+  <style>
+    body { font-family: Arial; padding: 20px; }
+    .department { border: 1px solid #bbb; padding: 12px; margin: 12px 0; }
+    .member { padding: 7px; }
+    .contact { display: none; color: #555; }
+    .chosen { background: #cceeff; }
+  </style>
+</head>
+<body>
+  <header><h1>Team Members</h1></header>
+  <main>
+    <section class="department">
+      <h2>Development</h2>
+      <div class="team">
+        <div class="member manager">Riya - Manager</div>
+        <div class="member">Aman <span class="contact">aman@example.com</span></div>
+        <div class="member">Neha <span class="contact">neha@example.com</span></div>
+        <div class="member">Karan <span class="contact">karan@example.com</span></div>
+      </div>
+    </section>
+    <section class="department">
+      <h2>Design</h2>
+      <div class="team">
+        <div class="member manager">Rahul - Manager</div>
+        <div class="member">Simran <span class="contact">simran@example.com</span></div>
+        <div class="member">Dev <span class="contact">dev@example.com</span></div>
+      </div>
+    </section>
+    <button id="random">Random Employee</button>
+    <button id="collapse">Collapse/Expand Teams</button>
+  </main>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="Q5.js"></script>
+</body>
+</html>

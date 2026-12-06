@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog Admin</title>
+  <style>
+    body { font-family: Arial; padding: 20px; }
+    .post { border: 1px solid #ccc; padding: 12px; margin: 10px 0; }
+    .tag { color: #087b45; font-size: 13px; }
+    .highlight { background: #fff1b8; }
+  </style>
+</head>
+<body>
+  <header><h1>Blog Posts</h1></header>
+  <main>
+    <div id="posts">
+      <article class="post"><h3>Learning JavaScript</h3><p>Basics of programming.</p></article>
+      <article class="post"><h3>Cloud Computing Guide</h3><p>Introduction to cloud services.</p></article>
+      <article class="post"><h3>Web Design Tips</h3><p>Make better websites.</p></article>
+      <article class="post"><h3>Getting Started with jQuery</h3><p>Simple DOM operations.</p></article>
+      <article class="post"><h3>Study Routine</h3><p>Plan your daily learning.</p></article>
+    </div>
+    <button id="add">Add New Post</button>
+    <button id="featured">Prepend Featured Post</button>
+    <button id="remove">Remove Last Post</button>
+    <button id="tag">Add Tag to First Post</button>
+  </main>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="Q8.js"></script>
+</body>
+</html>

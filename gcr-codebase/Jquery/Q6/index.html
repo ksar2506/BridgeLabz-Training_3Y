@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Event Subscription</title>
+  <style>
+    body { font-family: Arial; padding: 20px; }
+    li { margin: 8px; }
+    .on { color: green; }
+  </style>
+</head>
+<body>
+  <header><h1>Subscription Panel</h1></header>
+  <main>
+    <button id="sub">Subscribe</button><button id="unsub">Unsubscribe</button>
+    <ul id="topics">
+      <li>Tech Updates <button class="remove">Remove</button></li>
+      <li>College Events <button class="remove">Remove</button></li>
+      <li>Workshops <button class="remove">Remove</button></li>
+      <li>Job Alerts <button class="remove">Remove</button></li>
+      <li>Webinars <button class="remove">Remove</button></li>
+    </ul>
+    <input id="newTopic" placeholder="New topic"><button id="add">Add Topic</button>
+    <p id="status"></p>
+  </main>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="Q6.js"></script>
+</body>
+</html>
